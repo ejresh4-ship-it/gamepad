@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>12</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>x64</Platforms>
+    <AssemblyName>GamePadStudio</AssemblyName>
+    <Version>1.0.0</Version>
+    <Company>GamePad Studio</Company>
+    <Product>GamePad Studio</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GamePadStudio.Core\GamePadStudio.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Nefarius.Drivers.HidHide" Version="3.5.1" />
+  </ItemGroup>
+
+</Project>

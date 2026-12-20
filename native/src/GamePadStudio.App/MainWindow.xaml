@@ -1,0 +1,42 @@
+<Window x:Class="GamePadStudio.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="GamePad Studio" Height="720" Width="1120"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource BgBrush}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#0B1120" Padding="24,14" BorderBrush="#1E293B" BorderThickness="0,0,0,1">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="GamePad Studio" FontSize="19" FontWeight="Black"
+                           Foreground="{StaticResource TextBrush}" VerticalAlignment="Center" />
+                <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Button x:Name="NavHome" Style="{StaticResource NavButton}" Content="میزکار" Click="NavHome_Click" Margin="4,0" />
+                    <Button x:Name="NavPick" Style="{StaticResource NavButton}" Content="انتخاب کنسول" Click="NavPick_Click" Margin="4,0" />
+                    <Button x:Name="NavMap" Style="{StaticResource NavButton}" Content="نقشه دکمه‌ها" Click="NavMap_Click" Margin="4,0" />
+                    <Button x:Name="NavCal" Style="{StaticResource NavButton}" Content="کالیبراسیون" Click="NavCal_Click" Margin="4,0" />
+                    <Button x:Name="NavProfiles" Style="{StaticResource NavButton}" Content="پروفایل‌ها" Click="NavProfiles_Click" Margin="4,0" />
+                    <Button x:Name="NavDiag" Style="{StaticResource NavButton}" Content="عیب‌یابی" Click="NavDiag_Click" Margin="4,0" />
+                </StackPanel>
+                <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Ellipse Width="10" Height="10" Fill="{StaticResource AccentBlueBrush}" VerticalAlignment="Center" Margin="0,0,8,0" />
+                    <TextBlock x:Name="StatusText" Text="..." Foreground="{StaticResource SubTextBrush}" VerticalAlignment="Center" Margin="0,0,16,0" />
+                    <Button x:Name="LangToggle" Style="{StaticResource NavButton}" Content="EN" Click="LangToggle_Click" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Pages -->
+        <ContentControl Grid.Row="1" x:Name="PageHost" Margin="32,24,32,24" />
+    </Grid>
+</Window>
